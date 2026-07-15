@@ -1,0 +1,2 @@
+### Obtener la información del profesional
+GET http://localhost:8080/professional
